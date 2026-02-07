@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAPPY VALENTINE'S DAY</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="wrapper">
+    <!-- Column 1 -->
+    <div class="column1">
+        <div class="container">
+            <div class="envelope-wrapper">
+                <div class="envelope">
+                    <div class="letter">
+                        <div class="text">
+                            <strong>Dearest Person,</strong>
+                            <p>
+                                I just want you to know that I really appreciate you.
+                                Talking to you always makes my day lighter,
+                                and I’m grateful for the moments we share.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="heart"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="column2">
+        <div class="separator-box">
+
+            <!-- INVISIBLE YOUTUBE AUDIO -->
+            <iframe
+                id="yt-player"
+                src=""
+                style="display:none;"
+                allow="autoplay; encrypted-media">
+            </iframe>
+
+            <h2>Would you date me this Feb 14?</h2>
+            <img src="https://media.tenor.com/LRDMe1QpqFYAAAAC/cat-cute.gif">
+
+            <button class="playAudio" onclick="playAudio()">Play Audio</button>
+            <button class="yesBTN" onclick="yesButton()">Yes</button>
+            <button class="noBTN" id="noBTN">No</button>
+
+        </div>
+    </div>
+</div>
+
+<script>
+// Envelope animation
+const envelope = document.querySelector('.envelope-wrapper');
+envelope.addEventListener('click', () => {
+    envelope.classList.toggle('flap');
+});
+
+// YouTube invisible audio
+const player = document.getElementById("yt-player");
+
+function playAudio() {
+    player.src = "https://www.youtube.com/embed/SctrVF37GAQ?autoplay=1";
+}
+
+// Yes button
+function yesButton() {
+    alert("Yeyy! Iloooveyoooouuu pooo ❤️");
+    location.reload();
+}
+
+// No button escape
+const noBTN = document.getElementById("noBTN");
+noBTN.addEventListener("mouseenter", () => {
+    noBTN.style.position = "absolute";
+    noBTN.style.top = Math.random() * 90 + "%";
+    noBTN.style.left = Math.random() * 90 + "%";
+});
+</script>
+
+</body>
+</html>
